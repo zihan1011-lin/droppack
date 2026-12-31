@@ -24,7 +24,7 @@
 
 支持单曲、EP 和专辑。遇到不懂的内容，点旁边的 **i** 查看说明。
 
-<img src="docs/step-zh.png" alt="选择发行地区">
+<img src="docs/step-zh.png" alt="选择发行平台">
 
 ## 打包下载
 
