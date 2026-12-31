@@ -52,6 +52,6 @@ droppack 不会代为上传。请打开对应网站，逐行复制，再自行�
 
 <br>
 
-<sub>截图中的艺人和歌曲均为虚构。画作为卡拉瓦乔《手提歌利亚头颅的大卫》，藏于维也纳艺术史博物馆，属于公有领域。droppack 与文中提到的发行商和音乐平台没有关联，相关名称归各自所有者所有。字体为 Host Grotesk 和 Noto Sans SC，采用 [SIL Open Font License](fonts)。</sub>
+<sub>截图仅作演示，内容整理自 Westside Gunn 专辑《Pray for Paris》的公开资料，与艺人和厂牌没有关联。画作不是专辑原封面，为卡拉瓦乔《手提歌利亚头颅的大卫》，藏于维也纳艺术史博物馆，属于公有领域。droppack 与文中提到的发行商和音乐平台没有关联，相关名称归各自所有者所有。字体为 Host Grotesk 和 Noto Sans SC，采用 [SIL Open Font License](fonts)。</sub>
 
 <sub>© 2026 droppack，保留所有权利。droppack 不是开源软件，请勿修改、转卖或上传到其他地方。</sub>

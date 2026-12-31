@@ -52,6 +52,6 @@ The forms are based on each distributor's public help pages from December 2026. 
 
 <br>
 
-<sub>The artist and song in the pictures are made up. The painting is Caravaggio's *David with the Head of Goliath*, Kunsthistorisches Museum, Vienna, public domain. droppack is not affiliated with any distributor or streaming service named here, and their names belong to their owners. Fonts: Host Grotesk and Noto Sans SC, [SIL Open Font License](fonts).</sub>
+<sub>The pictures are a demo, filled in from public information about the album *Pray for Paris* by Westside Gunn. droppack has no connection to the artist or label. The painting is not the album cover. It is Caravaggio's *David with the Head of Goliath*, Kunsthistorisches Museum, Vienna, public domain. droppack is not affiliated with any distributor or streaming service named here, and their names belong to their owners. Fonts: Host Grotesk and Noto Sans SC, [SIL Open Font License](fonts).</sub>
 
 <sub>© 2026 droppack. All rights reserved. droppack is not open source. Please don't modify, resell or upload it elsewhere.</sub>
